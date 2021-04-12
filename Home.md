@@ -21,7 +21,7 @@ Bellow, you can find the list of libraries and their documentation link.
 4. [Lodash](https://lodash.com/)
 5. [file-saver](https://github.com/eligrey/FileSaver.js/)
 6. [json2csv](https://github.com/eligrey/FileSaver.js)
-7. [axio](https://axios-http.com/)
+7. [axios](https://axios-http.com/)
 
 ## Hardware and software requirements:
 
