@@ -29,7 +29,7 @@ For example, you can access sources by typing https://tnrs.xyz/sources on your b
 
 # How to add a new route
 
-To add a new route you need to create a new file inside `/pages` with the name of the route that you want.
+To add a new route you need to create a file inside `/pages` with the name of the route that you want.
 
 The modular architecture of TNRS already provides components to facilitate the addition of a new route.
 
