@@ -1,6 +1,6 @@
 # How it works
 
-Please, read the NextJS documentation referent to routes to familiarize yourself with this feature.
+Please, read the NextJS documentation referent to routes to get a deeper understand of this feature.
 
 We use the NextJS feature that converts each document inside the `/pages` folder to a route.
 You can find the folder [here](https://github.com/EnquistLab/TNRSweb/tree/main/pages)
