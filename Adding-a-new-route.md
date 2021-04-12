@@ -9,7 +9,6 @@ There are a few routes on TNRSweb already.
 The main route is the index, which can be accessed via [htts://tnrs.xyz/](htts://tnrs.xyz/).
 When this documentation was written, the existing routes were the following:
 
-'
 ```
 .
 ├── about.js
