@@ -66,7 +66,7 @@ Right now it clones the repository,
 and call the npm binary with the correct parameters to export the static files to the `out`.
 Afterwards the shell script moves the content of `out` to the apache folder.
 
-```shell
+```bash
 #!/usr/bin/env bash
 
 # FIXME: parameterize these
